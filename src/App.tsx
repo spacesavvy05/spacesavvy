@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import Home from './pages/Home';
@@ -52,6 +53,7 @@ export default function App() {
         {/* GLOBAL FOOTER */}
         <Footer />
       </div>
+      <Analytics />
     </Router>
   );
 }

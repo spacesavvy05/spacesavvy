@@ -735,6 +735,16 @@ export default function ArticleTemplate({ params }: PageProps = {}) {
             )}
           </p>
 
+          {activePost.showFeaturedImageInArticle && featuredImageSrc && (
+            <ArticleImage
+              imageUrl={featuredImageSrc}
+              title={title}
+              postCategory={category}
+              postSlug={slug || ''}
+              alt={activePost.featuredImageAlt}
+            />
+          )}
+
           {/* TWEAK 3: Takeaway box with leading-relaxed */}
           {takeaway && (
             <section className="bg-amber-50/70 border border-amber-200/80 rounded-2xl p-5 mb-8 shadow-xs">
@@ -896,6 +906,33 @@ export default function ArticleTemplate({ params }: PageProps = {}) {
                         </p>
                       );
                     })}
+
+                    {section.comparison && (
+                      <div className="my-8 overflow-x-auto rounded-2xl border border-stone-200 bg-white">
+                        <table className="w-full border-collapse text-left text-sm">
+                          <thead className="bg-stone-100 text-stone-900">
+                            <tr>
+                              {section.comparison.headers.map((header, headerIndex) => (
+                                <th key={headerIndex} scope="col" className="px-4 py-3 font-bold">
+                                  {header}
+                                </th>
+                              ))}
+                            </tr>
+                          </thead>
+                          <tbody className="divide-y divide-stone-200">
+                            {section.comparison.rows.map((row, rowIndex) => (
+                              <tr key={rowIndex}>
+                                {row.map((cell, cellIndex) => (
+                                  <td key={cellIndex} className="px-4 py-3 align-top text-stone-700">
+                                    {cell}
+                                  </td>
+                                ))}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    )}
 
                     {!isDuplicatePhoto && section.image && (
                       <ArticleImage

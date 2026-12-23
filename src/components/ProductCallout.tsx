@@ -40,7 +40,7 @@ export default function ProductCallout({ product, alsoGood }: ProductCalloutProp
           rel="sponsored nofollow noopener noreferrer"
           className="shrink-0 inline-flex items-center justify-center gap-1.5 bg-stone-900 hover:bg-amber-700 text-white font-bold text-xs uppercase tracking-wider py-3 px-5 rounded-xl transition-colors duration-200 cursor-pointer text-center"
         >
-          <span>Check price on Amazon</span>
+          <span>CHECK PRICE ON AMAZON</span>
           <span aria-hidden="true">↗</span>
         </a>
       </div>

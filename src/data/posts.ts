@@ -20,6 +20,10 @@ export interface Section {
   body: string;
   image?: string;
   imageAlt?: string;
+  comparison?: {
+    headers: [string, string];
+    rows: [string, string][];
+  };
   product?: Product;
   alsoGood?: AltPick[];
   group?: string; // question heading (H2) that starts a new group of ideas
@@ -48,6 +52,7 @@ export interface Post {
   publishDate: string;
   featuredImageSrc: string;
   featuredImageAlt: string;
+  showFeaturedImageInArticle?: boolean;
   excerpt: string;
   faqs?: FAQItem[];
   intro?: string[];
@@ -69,6 +74,148 @@ export const CATEGORIES = [
 ] as const;
 
 export const posts: Post[] = [
+  {
+    "slug": "january-decor-after-christmas-cozy-winter-ideas",
+    "title": "January Decor After Christmas: 12 Cozy Winter Ideas (So Your Home Doesn’t Feel Bare)",
+    "excerpt": "Packing up Christmas leaving your apartment stark? Use this Keep vs. Remove checklist and 12 warm, clutter-free January decor ideas to make your home cozy all winter.",
+    "category": "Holiday Decor",
+    "publishDate": "2026-12-23",
+    "readTime": "7 min read",
+    "takeaway": "Remove holiday-specific motifs while keeping plain greenery, warm 2700K lighting, and heavy neutral textures to keep your home cozy through winter.",
+    "featuredImageAlt": "Cozy small apartment living room decorated for January after Christmas with a cream sofa, chunky knit throw, unlit cedar stems in a ceramic vase, and warm amber candles.",
+    "featuredImageSrc": "/images/blog/january-decor-after-christmas-cozy-winter-ideas/january-decor-after-christmas-living-room.webp",
+    "showFeaturedImageInArticle": true,
+    "intro": [
+      "The best way to decorate in January after Christmas is to **remove holiday-specific motifs (red bows, Santas, stockings, and colored lights) while keeping plain greenery, warm 2700K lighting, and heavy neutral textures.** That simple edit stops a room from feeling stark and unfinished the afternoon the tree comes down, without buying a single box of \"January decor.\"",
+      "If you’ve ever packed away Christmas decor and felt like your living room suddenly echoed, you’re not imagining it. You didn’t just remove ornaments; you stripped out half your warm light sources and visual layers at once. Instead of rushing to buy new seasonal clutter, treat the first week of January as a calm reset: clear the loud holiday colors, keep the quiet winter glow, and add back just enough texture to carry you comfortably through February."
+    ],
+    "sections": [
+      {
+        "title": "Quick Decision Table: What to Keep vs. What to Pack Away",
+        "body": "Before you tape up a single storage bin, sort your room into two fast piles so you don't accidentally pack away items that work all winter.",
+        "comparison": {
+          "headers": ["Keep Out for January", "Pack Away Until Next December"],
+          "rows": [
+            ["Plain faux or fresh evergreen stems, cedar, and eucalyptus", "Red/plaid ribbons, stockings, and Christmas signs"],
+            ["Warm-white steady fairy lights & cordless/table lamps", "Colored blinking string lights and ornament-heavy garlands"],
+            ["Undecorated mini flocked trees, birch logs, and pinecones", "Santas, nutcrackers, nativity scenes, and gnomes"],
+            ["Chunky knit throws, faux fur, bouclé, and linen pillows", "Red, candy-cane, or novelty holiday pillow covers"],
+            ["Plain white ceramic houses, brass candlesticks, and lanterns", "Sparkly red/green tinsel, poinsettias, and glass ornaments"]
+          ]
+        }
+      },
+      {
+        "title": "How to Reset a Post-Christmas Room in 3 Simple Steps",
+        "body": "1. **Clear and wipe down flat surfaces first.** Take everything off the coffee table, console, and mantel before styling anything back. A five-minute wipe-down gets rid of stray pine needles and glitter so the room feels genuinely fresh.\n2. **Replace missing tree light before adding decor.** That empty corner feels depressing mostly because it lost 200 warm bulbs. Put a floor lamp, a rechargeable wall sconce, or a woven basket with a cozy throw right where the tree stood.\n3. **Rebuild using the 3-texture rule.** Pair one smooth reflective surface (brass, glass, or a mirror), one rough organic element (wood tray, ceramic vase, or bare branches), and one soft textile (chunky knit or wool)."
+      },
+      {
+        "group": "12 Cozy January Decor Ideas After Christmas",
+        "title": "1. Swap Colored Tree Glow for Warm 2700K Table Lamps",
+        "body": "The fastest way to erase the post-Christmas slump is replacing overhead ceiling glare with eye-level warm light. Use **2700K warm-white bulbs** on smart plugs or timers set to switch on right before dusk so your apartment greets you with the same cozy hum the tree used to give off.\n\nWhy it works: Replaces the lost ambient glow from your Christmas tree at eye level without harsh overhead glare.",
+        "product": {
+          "name": "Ceramic Linen Shade Table Lamp (2700K Warm Bulb)",
+          "price": "~$35–$55",
+          "affiliateUrl": "https://www.amazon.com/s?k=cream+ceramic+table+lamp+linen+shade+2700k&tag=spacesavvy07-20"
+        }
+      },
+      {
+        "title": "2. Strip the Ornaments From One Evergreen Garland",
+        "body": "You don't need to buy new January greenery. Pull the red berries, bells, and ribbons off your plain cedar or pine garland and drape it across a mantel, shelf, or console table. Pair it with brass taper holders and pinecones for an effortless winter look.",
+        "image": "/images/blog/january-decor-after-christmas-cozy-winter-ideas/after-christmas-winter-mantel-decor.webp",
+        "imageAlt": "White fireplace mantel decorated after Christmas with an unadorned cedar garland, brass candlesticks, stacked neutral books, pinecones, and white ceramic houses."
+      },
+      {
+        "title": "3. Trade Sparkly Vases for Bare Branches and Plain Stems",
+        "body": "Empty the tinsel picks out of your vases and drop in a few clipped cedar sprigs, eucalyptus, or tall bare branches from outside. The sculptural lines give your eye height and movement without feeling \"holiday,\" especially down the center of a dining table.",
+        "image": "/images/blog/january-decor-after-christmas-cozy-winter-ideas/january-dining-table-winter-centerpiece.webp",
+        "imageAlt": "Wood dining table with a non-Christmas winter centerpiece featuring cedar and eucalyptus greenery, brass taper candles, amber votives, pinecones, and oatmeal linen napkins."
+      },
+      {
+        "title": "4. Fill the Empty Tree Corner Intentionally",
+        "body": "Instead of leaving a blank dent in your rug where the tree sat, anchor that corner with a tall floor lamp, a mid-size indoor olive or fiddle-leaf plant, or a structured woven basket holding rolled throws. It balances the room visually in under two minutes."
+      },
+      {
+        "title": "5. Layer Heavy Neutral Textiles Over Everyday Furniture",
+        "body": "Swap loud red or tartan pillow covers for oatmeal linen, cream bouclé, or sage velvet. In the bedroom, layering one chunky knit blanket over your duvet adds immediate visual warmth and actually gets used on cold evenings.\n\nWhy it works: Adds instant warmth and texture to a bare sofa or bed after packing away red holiday throws.",
+        "image": "/images/blog/january-decor-after-christmas-cozy-winter-ideas/cozy-january-bedroom-neutral-decor.webp",
+        "imageAlt": "Calm January bedroom with oatmeal linen bedding, chunky knit throw, sage and bouclé pillows, a plain greenery wreath, and a warm bedside lamp next to bare branches.",
+        "product": {
+          "name": "Oatmeal Chunky Knit Throw Blanket (50 by 60 inches)",
+          "price": "~$28–$45",
+          "affiliateUrl": "https://www.amazon.com/s?k=oatmeal+chunky+knit+throw+blanket+cozy&tag=spacesavvy07-20"
+        }
+      },
+      {
+        "title": "6. Use Reflective Surfaces to Stretch Short Winter Daylight",
+        "body": "January afternoons go dark fast. Leaning a brass-framed mirror on your entryway console or kitchen shelf behind a glowing table lamp effectively doubles the light output without crowding a small apartment.",
+        "image": "/images/blog/january-decor-after-christmas-cozy-winter-ideas/january-entryway-console-winter-decor.webp",
+        "imageAlt": "Minimalist wood entryway console table styled for winter with bare branches in a ceramic vase, warm ribbed glass lamp, brass mirror, and woven blanket basket."
+      },
+      {
+        "title": "7. Keep White Ceramic Village Houses, Drop the Santa",
+        "body": "If you bought plain white porcelain or ceramic house luminaries for Christmas, leave them out on a bookshelf or dining buffet with warm LED tea lights inside. Without red roofs or miniature Santas nearby, they read as clean Scandinavian winter decor."
+      },
+      {
+        "title": "8. Switch From Peppermint Scents to Woodsy & Warm Notes",
+        "body": "Peppermint and balsam immediately signal December. Rotating to cedar, amber, smoked vanilla, or a simple stovetop simmer pot (orange peels, cinnamon sticks, and water) makes the apartment feel like January without looking busy.\n\nWhy it works: Shifts the room from December peppermint to calm winter warmth without visual clutter.",
+        "product": {
+          "name": "Amber Glass Soy Candle (Cedar & Smoked Vanilla)",
+          "price": "~$14–$24",
+          "affiliateUrl": "https://www.amazon.com/s?k=amber+glass+candle+cedar+vanilla+soy&tag=spacesavvy07-20"
+        }
+      },
+      {
+        "title": "9. Build a 3-Piece Winter Coffee Table Tray",
+        "body": "Avoid scattering small trinkets across a bare table. Ground one wood or travertine tray with three distinct heights: a stacked neutral book, a ribbed amber glass candle, and a tiny matte bowl for pinecones or dried citrus slices.",
+        "image": "/images/blog/january-decor-after-christmas-cozy-winter-ideas/winter-coffee-table-tray-styling.webp",
+        "imageAlt": "Round oak coffee table tray styled for January with stacked neutral books, an amber jar candle, dried citrus and pinecones, and a stoneware vase of evergreen stems."
+      },
+      {
+        "title": "10. Turn Visible Storage Into Warm Decor",
+        "body": "Holiday wrapping clutter ruins the calm January vibe fast. Slide neutral woven seagrass or rope baskets under an entryway console table or next to the sofa to tuck away extra throws, charging cords, and winter scarves.\n\nWhy it works: Fills an empty corner or slides under an entryway console to hide extra winter throws neatly.",
+        "product": {
+          "name": "Woven Seagrass Blanket Basket with Handles",
+          "price": "~$22–$38",
+          "affiliateUrl": "https://www.amazon.com/s?k=woven+seagrass+storage+basket+blankets+handles&tag=spacesavvy07-20"
+        }
+      },
+      {
+        "title": "11. Carve Out One \"Slow Corner\" for Quiet Evenings",
+        "body": "Pick one armchair near a window or outlet, add a small side table, a warm reading lamp, and a knit throw. Having one dedicated low-light spot makes long January nights feel intentional rather than dreary.",
+        "image": "/images/blog/january-decor-after-christmas-cozy-winter-ideas/cozy-winter-reading-nook-corner.webp",
+        "imageAlt": "Cozy cream bouclé armchair by a frosted winter window with a chunky knit blanket, warm lamp, candle, steaming mug, and woven basket of rolled throws."
+      },
+      {
+        "title": "12. Rotate What You Already Own Between Rooms",
+        "body": "Before hitting \"add to cart,\" shop your own apartment. Moving a ceramic lamp from your bedroom to the entryway, or swapping your living room throw for the textured blanket at the foot of your bed, refreshes a room for $0."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "When should you take down Christmas decorations?",
+        "answer": "Most households take down Christmas-specific decor either between December 26 and January 1 or right after Twelfth Night (January 6). Once you pack away the overtly festive pieces, leaving neutral winter greenery, candles, and warm lamps up through late February keeps the house feeling cozy until spring."
+      },
+      {
+        "question": "What colors look best for January decor after Christmas?",
+        "answer": "Warm neutrals work best during dim winter months because they bounce available daylight back into the room. Build your base with cream, ivory, oatmeal, and warm oak wood tones, then ground it with muted sage green, brushed brass, or soft terracotta accents."
+      },
+      {
+        "question": "Can you leave fairy lights up in January?",
+        "answer": "Yes, just switch them off blinking or multicolor modes. Keeping warm-white steady fairy lights tucked inside a glass cloche, woven around a plain garland, or draped softly across a dark bookshelf reads as calm ambient lighting rather than leftover holiday decor."
+      },
+      {
+        "question": "How long should winter decor stay up before spring decorating?",
+        "answer": "January decor typically feels natural from early January through mid-to-late February. As daylight gets longer in March, swap heavy knit throws and cedar sprigs for lighter linen textures and fresh tulips or eucalyptus."
+      }
+    ],
+    "pins": [
+      {
+        "src": "/images/pins/pin-january-decor-after-christmas-1.webp",
+        "alt": "Pinterest pin: 12 cozy January decor ideas after Christmas",
+        "description": "12 cozy January decor ideas after Christmas: warm 2700K lamps, plain evergreen, neutral textures, winter table styling, and a calm reading nook. #januarydecor #winterdecor #afterchristmasdecor #smallapartment"
+      }
+    ]
+  },
   {
     "slug": "no-drill-small-closet-organization-hacks",
     "title": "11 No-Drill Small Closet Organization Hacks (Double Your Space Without Holes)",
